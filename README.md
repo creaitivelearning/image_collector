@@ -37,7 +37,7 @@ npm start
 4. Open:
 
 ```text
-http://localhost:3000
+http://localhost:3001
 ```
 
 ## Mac Double-Click Launch
